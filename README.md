@@ -53,6 +53,10 @@ Merge guards ──► normalisation ──► PostgreSQL ──► REST API ─
 
 **Save the free-tier quota.** Obvious marketing emails are filtered on sender and subject before any LLM call. The filter never looks at the body, because real order emails often carry marketing footers.
 
+## How I built it
+
+I designed the product, the pipeline and its rules: classification, parsing, merge guards and return identity. I wrote the code with an AI coding agent (Claude Code). For each change I specified what it should do, reviewed the generated code, tested it against real order emails and debugged what broke.
+
 ## Security and privacy
 
 - Gmail access is read-only.
